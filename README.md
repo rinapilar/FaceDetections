@@ -68,3 +68,4 @@ Output of demo.py:
 ![Alt text](demo_result.png?raw=true)
 Editado por Yovana Lopez
 modificado el dia 14 de junio
+Correccion realizada en la rama Fix-type-readme
