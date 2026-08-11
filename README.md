@@ -4,7 +4,7 @@ This is a module for face detection with convolutional neural networks (CNNs). I
 
 **Requirements**
     
-    1. TensorFlow
+    1. Fabiana Palacio
     2. OpenCV for Python
 
 **Network topology**
